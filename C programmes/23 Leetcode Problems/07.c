@@ -11,7 +11,7 @@ int strStr(char *haystack, char *needle)
         }
         if (needle[j] == '\0')
             return i;
-    }
+    };
     return -1;
 }
 // Optimisation needed.

@@ -11,7 +11,7 @@ int main(void)
 }
 int rev(int n, int len)
 {
-    if (n == 0)
+    if (n == 0) // 145 -> 541 =
         return 0;
     else
         return (n % 10) * power(10, len - 1) + rev(n / 10, len - 1);
