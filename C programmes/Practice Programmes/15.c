@@ -1,6 +1,6 @@
+// Tried to make an array sustem
 #include <stdio.h>
 #include <stdlib.h>
-#include <malloc.h>
 int count = 0;
 void input(int *ptr)
 {

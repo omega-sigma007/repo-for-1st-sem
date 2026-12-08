@@ -1,3 +1,4 @@
+// Inverse of a matrix
 #include <stdio.h>
 #define n 3
 static int inline Pow(int b, int i)
@@ -5,7 +6,7 @@ static int inline Pow(int b, int i)
     return ((b == -1) && (i % 2 == 0)) ? 1 : -1;
 }
 
-int mi[2][2];
+int mi[n - 1][n - 1];
 void printMat(int size, int x[size][size])
 {
     for (int i = 0; i < size; i++)
