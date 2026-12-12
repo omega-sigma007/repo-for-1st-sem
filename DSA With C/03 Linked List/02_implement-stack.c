@@ -61,10 +61,8 @@ void disp()
 {
     if (top)
     {
-        for (node *i = top;; i = i->next)
+        for (node *i = top; i != NULL; i = i->next)
         {
-            if (i == NULL)
-                return;
             printf("Value = %d\tAddress = %u\n", i->val, i);
         }
     }
