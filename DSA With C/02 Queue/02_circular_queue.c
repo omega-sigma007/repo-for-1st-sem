@@ -1,3 +1,7 @@
+// Logic :-
+// rear points at the last insert index.
+// front points at the index where deletion is possible.
+// after deleting the last input , it points at -1, i.e. nowhere.
 #include <stdio.h>
 #include <stdlib.h>
 #define size 4
