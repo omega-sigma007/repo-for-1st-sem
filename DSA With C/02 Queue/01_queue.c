@@ -40,7 +40,7 @@ int main(void)
     printf("1 -> ENQUEUE\n");
     printf("2 -> DEQUEUE\n");
     printf("3 -> EXIT\n");
-    printf("Enteer your choice = ");
+    printf("Enter your choice = ");
     scanf("%d", &n);
     switch (n)
     {
